@@ -1,7 +1,7 @@
 {
   "id": "kirkland",
   "name": "Kirkland",
-  "lastUpdated": "2026-06-29",
+  "lastUpdated": "2026-11-21",
   "source": "https://www.ville.kirkland.qc.ca/services-to-citizens/residual-waste--br--collections/door-to-door-collection-services",
   "resources": {
     "general": {
@@ -93,19 +93,19 @@
           "frequency": "monthly",
           "informationalCard": true,
           "dates": [
-            "2026-01-11",
-            "2026-01-12",
-            "2026-01-13",
-            "2026-01-14",
-            "2026-01-15",
-            "2026-01-16",
-            "2026-01-17",
-            "2026-01-18",
-            "2026-01-19",
-            "2026-01-20",
-            "2026-01-21",
-            "2026-01-22",
-            "2026-01-23"
+            "2027-01-10",
+            "2027-01-11",
+            "2027-01-12",
+            "2027-01-13",
+            "2027-01-14",
+            "2027-01-15",
+            "2027-01-16",
+            "2027-01-17",
+            "2027-01-18",
+            "2027-01-19",
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22"
           ],
           "notes": "Natural Christmas trees are collected during the published January pickup window."
         }
