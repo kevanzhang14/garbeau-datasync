@@ -1,7 +1,7 @@
 {
   "id": "vaudreuil-dorion",
   "name": "Vaudreuil-Dorion",
-  "lastUpdated": "2026-06-23",
+  "lastUpdated": "2026-12-09",
   "source": "https://www.ville.vaudreuil-dorion.qc.ca/en/environment/waste-and-recycling/collections-and-schedules",
   "resources": {
     "general": {
@@ -67,11 +67,11 @@
           "frequency": "biweekly",
           "anchorDate": "2026-01-06",
           "seasonalOverride": {
-            "startDate": "2026-04-14",
-            "endDate": "2026-11-10",
+            "startDate": "2027-04-13",
+            "endDate": "2027-11-15",
             "frequency": "weekly"
           },
-          "notes": "Biweekly until Apr 13, then weekly Apr 14 - Nov 10"
+          "notes": "Biweekly until Apr 12, then weekly Apr 13 - Nov 15"
         },
         "bulky": {
           "dayOfWeek": 4,
@@ -83,26 +83,26 @@
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-04-27",
-            "2026-05-18",
-            "2026-10-19",
-            "2026-11-02",
-            "2026-11-16"
+            "2027-04-26",
+            "2027-05-17",
+            "2027-10-18",
+            "2027-11-01",
+            "2027-11-15"
           ],
           "cycleDays": 5,
-          "notes": "Spring: weeks of Apr 27 & May 18. Fall: weeks of Oct 19, Nov 2 & Nov 16."
+          "notes": "Spring: weeks of Apr 26 & May 17. Fall: weeks of Oct 18, Nov 1 & Nov 15."
         },
         "branches": {
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-04-27",
-            "2026-05-18",
-            "2026-06-08",
-            "2026-07-20",
-            "2026-08-31",
-            "2026-09-21",
-            "2026-10-12"
+            "2027-04-26",
+            "2027-05-17",
+            "2027-06-07",
+            "2027-07-19",
+            "2027-08-30",
+            "2027-09-20",
+            "2027-10-11"
           ],
           "notes": "See branch collection rules and dates on the city website."
         }
@@ -276,11 +276,11 @@
           "frequency": "biweekly",
           "anchorDate": "2026-01-06",
           "seasonalOverride": {
-            "startDate": "2026-04-14",
-            "endDate": "2026-11-10",
+            "startDate": "2027-04-13",
+            "endDate": "2027-11-15",
             "frequency": "weekly"
           },
-          "notes": "Biweekly until Apr 13, then weekly Apr 14 - Nov 10"
+          "notes": "Biweekly until Apr 12, then weekly Apr 13 - Nov 15"
         },
         "bulky": {
           "dayOfWeek": 4,
@@ -292,26 +292,26 @@
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-04-27",
-            "2026-05-18",
-            "2026-10-19",
-            "2026-11-02",
-            "2026-11-16"
+            "2027-04-26",
+            "2027-05-17",
+            "2027-10-18",
+            "2027-11-01",
+            "2027-11-15"
           ],
           "cycleDays": 5,
-          "notes": "Spring: weeks of Apr 27 & May 18. Fall: weeks of Oct 19, Nov 2 & Nov 16."
+          "notes": "Spring: weeks of Apr 26 & May 17. Fall: weeks of Oct 18, Nov 1 & Nov 15."
         },
         "branches": {
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-04-27",
-            "2026-05-18",
-            "2026-06-08",
-            "2026-07-20",
-            "2026-08-31",
-            "2026-09-21",
-            "2026-10-12"
+            "2027-04-26",
+            "2027-05-17",
+            "2027-06-07",
+            "2027-07-19",
+            "2027-08-30",
+            "2027-09-20",
+            "2027-10-11"
           ],
           "notes": "See branch collection rules and dates on the city website."
         }
@@ -469,11 +469,11 @@
           "frequency": "biweekly",
           "anchorDate": "2026-01-13",
           "seasonalOverride": {
-            "startDate": "2026-04-14",
-            "endDate": "2026-11-10",
+            "startDate": "2027-04-13",
+            "endDate": "2027-11-15",
             "frequency": "weekly"
           },
-          "notes": "Biweekly until Apr 13, then weekly Apr 14 - Nov 10"
+          "notes": "Biweekly until Apr 12, then weekly Apr 13 - Nov 15"
         },
         "bulky": {
           "dayOfWeek": 4,
@@ -485,26 +485,26 @@
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-04-27",
-            "2026-05-18",
-            "2026-10-19",
-            "2026-11-02",
-            "2026-11-16"
+            "2027-04-26",
+            "2027-05-17",
+            "2027-10-18",
+            "2027-11-01",
+            "2027-11-15"
           ],
           "cycleDays": 5,
-          "notes": "Spring: weeks of Apr 27 & May 18. Fall: weeks of Oct 19, Nov 2 & Nov 16."
+          "notes": "Spring: weeks of Apr 26 & May 17. Fall: weeks of Oct 18, Nov 1 & Nov 15."
         },
         "branches": {
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-05-04",
-            "2026-05-25",
-            "2026-06-15",
-            "2026-07-27",
-            "2026-09-07",
-            "2026-09-28",
-            "2026-10-19"
+            "2027-05-03",
+            "2027-05-24",
+            "2027-06-14",
+            "2027-07-26",
+            "2027-09-06",
+            "2027-09-27",
+            "2027-10-18"
           ],
           "notes": "See branch collection rules and dates on the city website."
         }
@@ -658,11 +658,11 @@
           "frequency": "biweekly",
           "anchorDate": "2026-01-13",
           "seasonalOverride": {
-            "startDate": "2026-04-14",
-            "endDate": "2026-11-10",
+            "startDate": "2027-04-13",
+            "endDate": "2027-11-15",
             "frequency": "weekly"
           },
-          "notes": "Biweekly until Apr 13, then weekly Apr 14 - Nov 10"
+          "notes": "Biweekly until Apr 12, then weekly Apr 13 - Nov 15"
         },
         "bulky": {
           "dayOfWeek": 4,
@@ -674,26 +674,26 @@
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-04-27",
-            "2026-05-18",
-            "2026-10-19",
-            "2026-11-02",
-            "2026-11-16"
+            "2027-04-26",
+            "2027-05-17",
+            "2027-10-18",
+            "2027-11-01",
+            "2027-11-15"
           ],
           "cycleDays": 5,
-          "notes": "Spring: weeks of Apr 27 & May 18. Fall: weeks of Oct 19, Nov 2 & Nov 16."
+          "notes": "Spring: weeks of Apr 26 & May 17. Fall: weeks of Oct 18, Nov 1 & Nov 15."
         },
         "branches": {
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-05-11",
-            "2026-06-01",
-            "2026-06-22",
-            "2026-08-03",
-            "2026-09-14",
-            "2026-10-05",
-            "2026-10-26"
+            "2027-05-10",
+            "2027-05-31",
+            "2027-06-21",
+            "2027-08-02",
+            "2027-09-13",
+            "2027-10-04",
+            "2027-10-25"
           ],
           "notes": "See branch collection rules and dates on the city website."
         }
@@ -1035,11 +1035,11 @@
           "frequency": "biweekly",
           "anchorDate": "2026-01-13",
           "seasonalOverride": {
-            "startDate": "2026-04-14",
-            "endDate": "2026-11-10",
+            "startDate": "2027-04-13",
+            "endDate": "2027-11-15",
             "frequency": "weekly"
           },
-          "notes": "Biweekly until Apr 13, then weekly Apr 14 - Nov 10"
+          "notes": "Biweekly until Apr 12, then weekly Apr 13 - Nov 15"
         },
         "bulky": {
           "dayOfWeek": 4,
@@ -1051,26 +1051,26 @@
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-04-27",
-            "2026-05-18",
-            "2026-10-19",
-            "2026-11-02",
-            "2026-11-16"
+            "2027-04-26",
+            "2027-05-17",
+            "2027-10-18",
+            "2027-11-01",
+            "2027-11-15"
           ],
           "cycleDays": 5,
-          "notes": "Spring: weeks of Apr 27 & May 18. Fall: weeks of Oct 19, Nov 2 & Nov 16."
+          "notes": "Spring: weeks of Apr 26 & May 17. Fall: weeks of Oct 18, Nov 1 & Nov 15."
         },
         "branches": {
           "dayOfWeek": null,
           "frequency": "weekly",
           "dates": [
-            "2026-05-11",
-            "2026-06-01",
-            "2026-06-22",
-            "2026-08-03",
-            "2026-09-14",
-            "2026-10-05",
-            "2026-10-26"
+            "2027-05-10",
+            "2027-05-31",
+            "2027-06-21",
+            "2027-08-02",
+            "2027-09-13",
+            "2027-10-04",
+            "2027-10-25"
           ],
           "notes": "See branch collection rules and dates on the city website."
         }
