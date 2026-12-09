@@ -1,7 +1,7 @@
 {
   "id": "salaberry-de-valleyfield",
   "name": "Salaberry-de-Valleyfield",
-  "lastUpdated": "2026-06-22",
+  "lastUpdated": "2026-12-09",
   "source": "https://www.ville.valleyfield.qc.ca/collecte",
   "resources": {
     "general": {
@@ -66,10 +66,11 @@
           "frequency": "weekly",
           "seasonalOverride": {
             "startDate": "2026-12-08",
-            "endDate": "2027-03-31",
+            "endDate": "2027-04-05",
             "frequency": "biweekly"
           },
-          "notes": "Weekly Tuesdays (Apr–early Dec), biweekly Tuesdays (Dec–Mar)"
+          "notes": "Weekly Tuesdays (Apr–early Dec), biweekly Tuesdays (Dec–Mar)",
+          "anchorDate": "2026-12-15"
         },
         "bulky": {
           "dayOfWeek": 1,
@@ -279,11 +280,12 @@
           "dayOfWeek": 1,
           "frequency": "weekly",
           "seasonalOverride": {
-            "startDate": "2026-12-01",
-            "endDate": "2027-03-31",
+            "startDate": "2026-12-07",
+            "endDate": "2027-04-04",
             "frequency": "biweekly"
           },
-          "notes": "Weekly Mondays (Apr–Nov), biweekly Mondays (Dec–Mar)"
+          "notes": "Weekly Mondays (Apr–Nov), biweekly Mondays (Dec–Mar)",
+          "anchorDate": "2026-12-07"
         },
         "bulky": {
           "dayOfWeek": 2,
@@ -387,11 +389,12 @@
           "dayOfWeek": 1,
           "frequency": "weekly",
           "seasonalOverride": {
-            "startDate": "2026-12-08",
-            "endDate": "2027-03-31",
+            "startDate": "2026-12-14",
+            "endDate": "2027-04-04",
             "frequency": "biweekly"
           },
-          "notes": "Weekly Mondays (Apr–early Dec), biweekly Mondays (Dec–Mar)"
+          "notes": "Weekly Mondays (Apr–early Dec), biweekly Mondays (Dec–Mar)",
+          "anchorDate": "2026-12-21"
         },
         "bulky": {
           "dayOfWeek": 4,
@@ -656,10 +659,11 @@
           "frequency": "weekly",
           "seasonalOverride": {
             "startDate": "2026-12-02",
-            "endDate": "2027-03-31",
+            "endDate": "2027-04-06",
             "frequency": "biweekly"
           },
-          "notes": "Weekly Wednesdays (Apr–Nov), biweekly Wednesdays (Dec–Mar)"
+          "notes": "Weekly Wednesdays (Apr–Nov), biweekly Wednesdays (Dec–Mar)",
+          "anchorDate": "2026-12-09"
         },
         "bulky": {
           "dayOfWeek": 2,
@@ -871,11 +875,12 @@
           "dayOfWeek": 3,
           "frequency": "weekly",
           "seasonalOverride": {
-            "startDate": "2026-12-02",
-            "endDate": "2027-03-31",
+            "startDate": "2026-12-30",
+            "endDate": "2027-04-06",
             "frequency": "biweekly"
           },
-          "notes": "Weekly Wednesdays (Apr–Nov), biweekly Wednesdays (Dec–Mar)"
+          "notes": "Weekly Wednesdays (Apr–Nov), biweekly Wednesdays (Dec–Mar)",
+          "anchorDate": "2026-12-30"
         },
         "bulky": {
           "dayOfWeek": 2,
