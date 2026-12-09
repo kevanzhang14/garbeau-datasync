@@ -5528,8 +5528,7 @@
           "frequency": "monthly",
           "weekOfMonth": [
             2,
-            4,
-            1
+            4
           ],
           "notes": "Residential only. Mattresses and upholstered items go with garbage. No refrigeration appliances. Place between 7 p.m. night before and 7 a.m."
         }
@@ -8926,9 +8925,8 @@
           "dayOfWeek": 3,
           "frequency": "monthly",
           "weekOfMonth": [
-            4,
             2,
-            1
+            4
           ],
           "notes": "Residential only. Mattresses and upholstered items go with garbage. No refrigeration appliances. Place between 7 p.m. night before and 7 a.m."
         }
