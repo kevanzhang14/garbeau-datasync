@@ -63,7 +63,7 @@
       "scheduleYear": 2026
     },
     "mtl-anjou": {
-      "lastUpdated": "2026-06-23",
+      "lastUpdated": "2026-12-21",
       "sourceType": "geojson",
       "scheduleYear": 2026
     },
@@ -78,7 +78,7 @@
       "scheduleYear": 2026
     },
     "mtl-lachine": {
-      "lastUpdated": "2026-06-23",
+      "lastUpdated": "2026-12-21",
       "sourceType": "geojson",
       "scheduleYear": 2026
     },
@@ -108,7 +108,7 @@
       "scheduleYear": 2026
     },
     "mtl-outremont": {
-      "lastUpdated": "2026-06-23",
+      "lastUpdated": "2026-12-21",
       "sourceType": "geojson",
       "scheduleYear": 2026
     },
@@ -138,7 +138,7 @@
       "scheduleYear": 2026
     },
     "mtl-verdun": {
-      "lastUpdated": "2026-06-23",
+      "lastUpdated": "2026-12-21",
       "sourceType": "geojson",
       "scheduleYear": 2026
     },
@@ -193,9 +193,9 @@
       "scheduleYear": 2026
     },
     "westmount": {
-      "lastUpdated": "2026-06-29",
+      "lastUpdated": "2026-12-21",
       "sourceType": "pdf",
-      "scheduleYear": 2026
+      "scheduleYear": 2027
     },
     "laval": {
       "lastUpdated": "2026-07-02"

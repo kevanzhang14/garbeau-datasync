@@ -1,7 +1,7 @@
 {
   "id": "mtl-verdun",
   "name": "Verdun",
-  "lastUpdated": "2026-06-23",
+  "lastUpdated": "2026-12-21",
   "source": "https://donnees.montreal.ca/dataset/2df0fa28-7a7b-46c6-912f-93b215bd201e",
   "resources": {
     "general": {
@@ -97,7 +97,6 @@
           "frequency": "monthly",
           "weekOfMonth": [
             1,
-            2,
             3
           ],
           "notes": "Mattresses and upholstered items go with garbage. No refrigeration appliances. Electronics to ecocentre. Place between 7 p.m. night before and 7 a.m."
@@ -1227,8 +1226,7 @@
           "frequency": "monthly",
           "weekOfMonth": [
             2,
-            4,
-            3
+            4
           ],
           "notes": "Mattresses and upholstered items go with garbage. No refrigeration appliances. Electronics to ecocentre. Place between 7 p.m. night before and 7 a.m."
         }
@@ -3915,7 +3913,6 @@
           "frequency": "monthly",
           "weekOfMonth": [
             1,
-            2,
             3
           ],
           "notes": "Mattresses and upholstered items go with garbage. No refrigeration appliances. Electronics to ecocentre. Place between 7 p.m. night before and 7 a.m."
@@ -5015,8 +5012,7 @@
           "frequency": "monthly",
           "weekOfMonth": [
             2,
-            4,
-            3
+            4
           ],
           "notes": "Mattresses and upholstered items go with garbage. No refrigeration appliances. Electronics to ecocentre. Place between 7 p.m. night before and 7 a.m."
         }
@@ -5485,7 +5481,6 @@
           "frequency": "monthly",
           "weekOfMonth": [
             1,
-            2,
             3
           ],
           "notes": "Mattresses and upholstered items go with garbage. No refrigeration appliances. Electronics to ecocentre. Place between 7 p.m. night before and 7 a.m."

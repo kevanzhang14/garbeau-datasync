@@ -1,7 +1,7 @@
 {
   "id": "mtl-lachine",
   "name": "Lachine",
-  "lastUpdated": "2026-06-23",
+  "lastUpdated": "2026-12-21",
   "source": "https://donnees.montreal.ca/dataset/2df0fa28-7a7b-46c6-912f-93b215bd201e",
   "resources": {
     "general": {
@@ -6809,13 +6809,12 @@
         },
         "bulky": {
           "dayOfWeek": 4,
-          "frequency": "weekly",
+          "frequency": "monthly",
           "weekOfMonth": [
             2,
-            4,
-            3
+            4
           ],
-          "notes": "1st and 3rd Thursday. Place items between 7 p.m. night before and 7 a.m."
+          "notes": "2nd and 4th Thursday. Place items between 7 p.m. night before and 7 a.m."
         },
         "garbage": {
           "dayOfWeek": 3,
@@ -13956,8 +13955,12 @@
         },
         "bulky": {
           "dayOfWeek": 4,
-          "frequency": "weekly",
-          "notes": "1st and 3rd Thursday. Place items between 7 p.m. night before and 7 a.m."
+          "frequency": "monthly",
+          "notes": "2nd and 4th Thursday. Place items between 7 p.m. night before and 7 a.m.",
+          "weekOfMonth": [
+            2,
+            4
+          ]
         },
         "organics": {
           "dayOfWeek": 4,
