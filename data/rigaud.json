@@ -1,7 +1,7 @@
 {
   "id": "rigaud",
   "name": "Rigaud",
-  "lastUpdated": "2026-06-23",
+  "lastUpdated": "2026-12-27",
   "source": "https://www.ville.rigaud.qc.ca/matieres-residuelles",
   "resources": {
     "general": {
@@ -70,11 +70,12 @@
           "dayOfWeek": null,
           "frequency": null,
           "dates": [
-            "2026-05-06",
-            "2026-05-27",
-            "2026-10-14",
-            "2026-11-04",
-            "2026-11-18"
+            "2027-04-28",
+            "2027-05-12",
+            "2027-10-06",
+            "2027-10-20",
+            "2027-11-03",
+            "2027-11-17"
           ],
           "notes": "Leaf collection in May, October, and November."
         },
@@ -82,11 +83,11 @@
           "dayOfWeek": null,
           "frequency": null,
           "dates": [
-            "2026-05-01",
-            "2026-07-03",
-            "2026-10-02"
+            "2027-04-02",
+            "2027-07-09",
+            "2027-10-01"
           ],
-          "notes": "1st Friday of May, July, and October."
+          "notes": "Collections in April, July, and October — see the city website for exact dates."
         },
         "branches": {
           "dayOfWeek": null,
